@@ -1,0 +1,334 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|c:\\users\\victus\\desktop\\projects\\c#\\project\\project\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|c:\\users\\victus\\desktop\\projects\\c#\\project\\project\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\project\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\project\\secertaryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\secertaryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|c:\\users\\victus\\desktop\\projects\\c#\\project\\project\\admintabs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\admintabs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\project\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|c:\\users\\victus\\desktop\\projects\\c#\\project\\project\\admintabs.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\admintabs.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|c:\\users\\victus\\desktop\\projects\\c#\\project\\project\\admintabs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\admintabs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|c:\\users\\victus\\desktop\\projects\\c#\\project\\project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|c:\\users\\victus\\desktop\\projects\\c#\\project\\project\\secertaryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\secertaryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|c:\\users\\victus\\desktop\\projects\\c#\\project\\project\\secertaryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\secertaryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|c:\\users\\victus\\desktop\\projects\\c#\\project\\project\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|c:\\users\\victus\\desktop\\projects\\c#\\project\\project\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|c:\\users\\victus\\desktop\\projects\\c#\\project\\project\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|c:\\users\\victus\\desktop\\projects\\c#\\project\\project\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|c:\\users\\victus\\desktop\\projects\\c#\\project\\project\\tcmscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\tcmscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|c:\\users\\victus\\desktop\\projects\\c#\\project\\project\\secretary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5AFDA7-98E5-90C4-3164-A14884667405}|Project\\Project.csproj|solutionrelative:project\\secretary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Project\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Project\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T07:31:57.886Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminTabs.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\AdminTabs.cs",
+              "RelativeDocumentMoniker": "Project\\AdminTabs.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\AdminTabs.cs [Design]",
+              "RelativeToolTip": "Project\\AdminTabs.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T07:05:45.488Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Project\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\LoginForm.cs [Design]",
+              "RelativeToolTip": "Project\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T18:54:04.328Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SecertaryForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\SecertaryForm.cs",
+              "RelativeDocumentMoniker": "Project\\SecertaryForm.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\SecertaryForm.cs [Design]",
+              "RelativeToolTip": "Project\\SecertaryForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T08:14:05.55Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Project\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\LoginForm.cs",
+              "RelativeToolTip": "Project\\LoginForm.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T06:41:12.189Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAOoUAAAAAAAAAAAUwHEVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-12-16T07:08:51.778Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminTabs.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\AdminTabs.Designer.cs",
+              "RelativeDocumentMoniker": "Project\\AdminTabs.Designer.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\AdminTabs.Designer.cs",
+              "RelativeToolTip": "Project\\AdminTabs.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T07:07:06.242Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminTabs.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\AdminTabs.cs",
+              "RelativeDocumentMoniker": "Project\\AdminTabs.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\AdminTabs.cs",
+              "RelativeToolTip": "Project\\AdminTabs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T07:07:07.518Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\Program.cs",
+              "RelativeDocumentMoniker": "Project\\Program.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\Program.cs",
+              "RelativeToolTip": "Project\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T06:44:28Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\AdminForm.cs",
+              "RelativeDocumentMoniker": "Project\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\AdminForm.cs [Design]",
+              "RelativeToolTip": "Project\\AdminForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T17:53:01.707Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\User.cs",
+              "RelativeDocumentMoniker": "Project\\User.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\User.cs",
+              "RelativeToolTip": "Project\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T08:11:29.121Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\AdminForm.cs",
+              "RelativeDocumentMoniker": "Project\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\AdminForm.cs",
+              "RelativeToolTip": "Project\\AdminForm.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T18:07:11.298Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\Class1.cs",
+              "RelativeDocumentMoniker": "Project\\Class1.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\Class1.cs",
+              "RelativeToolTip": "Project\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T08:06:35.931Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Secretary.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\Secretary.cs",
+              "RelativeDocumentMoniker": "Project\\Secretary.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\Secretary.cs",
+              "RelativeToolTip": "Project\\Secretary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T08:04:49.233Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SecertaryForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\SecertaryForm.Designer.cs",
+              "RelativeDocumentMoniker": "Project\\SecertaryForm.Designer.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\SecertaryForm.Designer.cs",
+              "RelativeToolTip": "Project\\SecertaryForm.Designer.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T12:45:11.144Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SecertaryForm.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\SecertaryForm.cs",
+              "RelativeDocumentMoniker": "Project\\SecertaryForm.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\SecertaryForm.cs",
+              "RelativeToolTip": "Project\\SecertaryForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T12:45:15.511Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "Project\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\LoginForm.Designer.cs",
+              "RelativeToolTip": "Project\\LoginForm.Designer.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T06:56:30.566Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TCMSContext.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\TCMSContext.cs",
+              "RelativeDocumentMoniker": "Project\\TCMSContext.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\Projects\\C#\\Project\\Project\\TCMSContext.cs",
+              "RelativeToolTip": "Project\\TCMSContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T08:09:31.714Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
